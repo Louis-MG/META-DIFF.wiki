@@ -12,3 +12,7 @@ Where `w_i` is the weight attributed to each k-mer p-value `p_i` (in our calcula
 This test is described by [Liu and Xie](https://doi.org/10.1080%2F01621459.2018.1554485).
 
 # Application of Glmnet
+
+Once the unitigs are sorted, the most differentials (from both conditions) are selected. Each unitig is decomposed into k-mers and the counts in each sample of these k-mers are used to build a matrix. A 10-fold classification of the samples using 75% of the samples to train the models and 25% to test them.
+
+The best result is given is the file `best_model.txt` with the standard deviation for the accuracy and kappa. The signature (ensemble of k-mers) that yielded the best model is given in the file `matrix.tsv`. A heatmap of the counts with hierarchical clustering of kmers and samples is also provided (`heatmap.pdf`).
