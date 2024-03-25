@@ -2,7 +2,7 @@ Kmdiff is a tool that finds k-mers in differential abundance between two conditi
 
 # What is a k-mer ?
 
-K-mers are words extracted from a text by sliding a window along consecutive positions in a text. See the figure:
+K-mers are words of length `k` extracted from a text by sliding a window along consecutive positions in a text. See the figure:
 
 ![kmer](https://github.com/Louis-MG/META-DIFF/assets/72504982/758ffe50-36d4-4ffd-b66e-2566127ad4c6)
 
