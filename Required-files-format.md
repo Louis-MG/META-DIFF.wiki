@@ -29,7 +29,7 @@ Or change the paths, were the databases are and were the results will be. It is 
 
 # Sequence to organism
 
-This file is essential to build the summary of alignments. Each subsequence of a genome (scaffold, contig, plasmid) must be linked to the name of the genome in the detailed version, and to the name of the species in the simple version. E.g.:
+This file is essential to build the summary of alignments. Each sequence of a genome (scaffold, contig, plasmid) present in the MMseqs2 database must be linked to the name of the genome in the detailed version, and to the name of the species in the simple version. E.g.:
 ```
 # simple:
 >AC_000001.1    Ovine adenovirus
@@ -54,3 +54,4 @@ This file is essential to build the summary of alignments. Each subsequence of a
 >AC_000009.1    Porcine adenovirus C, complete genome
 >AC_000004.1    Duck adenovirus A, complete genome
 ```
+How precise and/or global you want to go is up to you, but each sequence in your database must have a corresponding value.
