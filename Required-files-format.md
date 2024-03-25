@@ -26,3 +26,31 @@ condition:
     - healthy
 ```
 Or change the paths, were the databases are and were the results will be. It is important that you give _absolute_ paths and use double quotes `"`.
+
+# Sequence to organism
+
+This file is essential to build the summary of alignments. Each subsequence of a genome (scaffold, contig, plasmid) must be linked to the name of the genome in the detailed version, and to the name of the species in the simple version. E.g.:
+```
+# simple:
+>AC_000001.1    Ovine adenovirus
+>AC_000002.1    Bovine adenovirus
+>AC_000003.1    Canine adenovirus
+>AC_000004.1    Duck adenovirus
+>AC_000005.1    Human mastadenovirus
+>AC_000006.1    Human adenovirus
+>AC_000007.1    Human adenovirus
+>AC_000008.1    Human adenovirus
+>AC_000009.1    Porcine adenovirus
+>AC_000010.1    Simian adenovirus
+# detailed:
+>AC_000010.1    Simian adenovirus 21, complete genome
+>AC_000003.1    Canine adenovirus 1, complete genome
+>AC_000008.1    Human adenovirus 5, complete genome
+>AC_000006.1    Human adenovirus D, complete genome
+>AC_000007.1    Human adenovirus 2, complete genome
+>AC_000005.1    Human mastadenovirus A, complete genome
+>AC_000002.1    Bovine adenovirus B, complete genome
+>AC_000001.1    Ovine adenovirus A, complete genome
+>AC_000009.1    Porcine adenovirus C, complete genome
+>AC_000004.1    Duck adenovirus A, complete genome
+```
