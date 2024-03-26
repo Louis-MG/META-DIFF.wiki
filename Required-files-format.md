@@ -19,13 +19,13 @@ In this config file, you can change several parameters:
 - minimum size of unitigs to try to find a gene in its sequence.
 - max memory used by Bcalm2 (in Mo)
 
-You can also change the name of the conditions you experiment with for the run:
+You can also change the names of the conditions you experiment with for the run:
 ```snakemake
 condition:
     - acne
     - healthy
 ```
-Or change the paths, were the databases are and were the results will be. It is important that you give _absolute_ paths and use double quotes `"`.
+Or change the paths, were the databases are and were the results will be. :exclamation: It is important that you give _absolute_ paths and use double quotes `"` :exclamation:.
 
 # Sequence to organism
 
