@@ -1,4 +1,4 @@
-MMseqs2 is a tool that can among other things align sequences against a database. The module `search` is used in this pipeline.
+MMseqs2 is a tool that can among other things align sequences against a database. The module `search` :link: is used in this pipeline.
 
 This step is divided into 4 steps:
 
