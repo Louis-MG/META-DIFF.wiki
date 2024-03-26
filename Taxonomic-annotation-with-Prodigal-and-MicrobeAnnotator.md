@@ -7,11 +7,11 @@ seqkit seq --min-length 1000 case_kmers.unitigs.fa > case_unitigs.1000.fa
 ```
 The mean size of a bacterial gene is 1000bp, hence the threshold. You could lower the threshold; but keep in mind that a unitig could hold a *partial* gene sequence. Lowering the threshold may result in a very partial gene sequence and then a less precise annotation.
 
-# Prodigal
+# Prodigal :mag:
 
-Prodigal finds genes in sequences. It will output gene coordinates (`*.gbk`) as well as the protein translation (`*.faa`) of the genes detected :mag:.
+Prodigal finds genes in sequences. It will output gene coordinates (`*.gbk`) as well as the protein translation (`*.faa`) of the genes detected.
 
-# MicrobeAnnotator
+# MicrobeAnnotator :label: 
 
 The protein sequences obtained from Prodigal are annotated by MicrobeAnnotator. MicrobeAnnotator will look for annotations recursively in several databases. The results will be a matrix of pathway completions, a barplot of pathways complete at more than 50%, and a heatmap with pathways clustered by completion values. This makes the comparison of conditions easier by contrasting them.
 
