@@ -9,7 +9,7 @@ The mean size of a bacterial gene is 1000bp, hence the threshold. You could lowe
 
 # Prodigal
 
-Prodigal finds genes in sequences. It will output gene coordinates (`*.gbk`) as well as the protein translation (`*.faa`) of the genes detected.
+Prodigal finds genes in sequences. It will output gene coordinates (`*.gbk`) as well as the protein translation (`*.faa`) of the genes detected :mag:.
 
 # MicrobeAnnotator
 
