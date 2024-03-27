@@ -17,5 +17,6 @@ Once the unitigs are sorted, the most differentials (from both conditions) are s
 
 The best result (by accuracy) is given is the file `best_model.txt` with the kappa measure and their respective the standard deviations from the fold-change. The signature (ensemble of k-mers) that yielded the best model is given in the file `matrix.tsv`. A heatmap of the counts with hierarchical clustering of k-mers and samples is also provided (`heatmap.pdf`). E.g.:
 
-![Heatmap](/figures/heatmap.png)
+![heatmap](https://github.com/Louis-MG/META-DIFF/assets/72504982/13084857-32b4-4568-afe7-e3419409f7d6)
+
 
