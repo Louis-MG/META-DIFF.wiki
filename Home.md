@@ -2,7 +2,7 @@ Welcome to the META-DIFF wiki!
 
 Learn a bit more about each step, and get more information about the files required.
 
-# Menu :
+# :plate_with_cutlery: Menu :
 
 - Step 1: [Obtaining kmers in differential abundance with Kmdiff](https://github.com/Louis-MG/META-DIFF/wiki/Obtaining-kmers-in-differential-abundance-with-Kmdiff)
 - Step 2: [Building unitigs with Bcalm2](https://github.com/Louis-MG/META-DIFF/wiki/Building-unitigs-with-Bcalm2)
