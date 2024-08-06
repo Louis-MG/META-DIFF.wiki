@@ -16,7 +16,7 @@ It can contain single-ends as well as paired-ends.
 
 In this config file, you can change several parameters: 
 - the number of `threads`
-- minimum size of unitigs to predict genes.
+- minimum size of unitigs analysed to predict genes.
 - max memory used by Bcalm2 (in Mo)
 
 You can also change the names of the conditions you experiment with for the run:
