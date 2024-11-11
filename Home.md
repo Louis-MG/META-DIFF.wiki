@@ -8,7 +8,7 @@ Learn a bit more about each step, and get more information about the files requi
 - Step 2: [2. Building unitigs with Bcalm2](https://github.com/Louis-MG/META-DIFF/wiki/2.-Building-unitigs-with-Bcalm2)
 - Step 3: [3. Aligning unitigs with mmseqs2](https://github.com/Louis-MG/META-DIFF/wiki/3.-Aligning-unitigs-with-MMseqs2)
 - Step 4: [4. Functional annotation with Prodigal and MicrobeAnnotator](https://github.com/Louis-MG/META-DIFF/wiki/4.-Functional-annotation-with-Prodigal-and-MicrobeAnnotator)
-- Step 5: [5. Classification using unclassified DNA](https://github.com/Louis-MG/META-DIFF/wiki/5.-P%E2%80%90value-aggregation-for-feature-pre%E2%80%90selection)
+- Step 5: [5. P-value aggregation for feature pre-selection](https://github.com/Louis-MG/META-DIFF/wiki/5.-P%E2%80%90value-aggregation-for-feature-pre%E2%80%90selection)
 - Step 6: [6. Abundance matrix](https://github.com/Louis-MG/META-DIFF/wiki/6.-Abundance-matrix)
 - Step 7: [7. Sumup table](https://github.com/Louis-MG/META-DIFF/wiki/7.-Sumup-table)
 - Additional info: [Required files format](https://github.com/Louis-MG/META-DIFF/wiki/Required-files-format)
