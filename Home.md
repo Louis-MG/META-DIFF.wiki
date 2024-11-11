@@ -9,4 +9,6 @@ Learn a bit more about each step, and get more information about the files requi
 - Step 3: [3. Aligning unitigs with mmseqs2](https://github.com/Louis-MG/META-DIFF/wiki/3.-Aligning-unitigs-with-MMseqs2)
 - Step 4: [4. Functional annotation with Prodigal and MicrobeAnnotator](https://github.com/Louis-MG/META-DIFF/wiki/4.-Functional-annotation-with-Prodigal-and-MicrobeAnnotator)
 - Step 5: [5. Classification using unclassified DNA](https://github.com/Louis-MG/META-DIFF/wiki/5.-Classification-using-unclassified-DNA)
+- Step 6: [6. ]
+- Step 7: [7. ]
 - Additional info: [Required files format](https://github.com/Louis-MG/META-DIFF/wiki/Required-files-format)
