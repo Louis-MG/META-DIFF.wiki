@@ -11,6 +11,6 @@ Learn a bit more about each step, and get more information about the files requi
 - Step 5: [5. P-value aggregation for feature pre-selection](https://github.com/Louis-MG/META-DIFF/wiki/5.-P%E2%80%90value-aggregation-for-feature-pre%E2%80%90selection)
 - Step 6: [6. Abundance matrix](https://github.com/Louis-MG/META-DIFF/wiki/6.-Abundance-matrix)
 - Step 7: [7. Sumup table](https://github.com/Louis-MG/META-DIFF/wiki/7.-Sumup-table)
-- Step 8: [8. Machine-learning](https://github.com/Louis-MG/META-DIFF/wiki/8.-machine--learning)
+- Step 8: [8. Machine-learning](https://github.com/Louis-MG/META-DIFF/wiki/8.-Machine%E2%80%90learning)
 - Step 9: [9. Neptune](https://github.com/Louis-MG/META-DIFF/wiki/9.-Neptune)
 - Additional info: [Required files format](https://github.com/Louis-MG/META-DIFF/wiki/Required-files-format)
