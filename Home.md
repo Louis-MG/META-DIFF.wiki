@@ -14,3 +14,4 @@ Learn a bit more about each step, and get more information about the files requi
 - Step 8: [8. Machine-learning](https://github.com/Louis-MG/META-DIFF/wiki/8.-Machine%E2%80%90learning)
 - Step 9: [9. Neptune](https://github.com/Louis-MG/META-DIFF/wiki/9.-Neptune)
 - Additional info: [Required files format](https://github.com/Louis-MG/META-DIFF/wiki/Required-files-format)
+- [FAQ and common troubleshooting](https://github.com/Louis-MG/META-DIFF/wiki/)
