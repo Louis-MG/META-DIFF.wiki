@@ -19,10 +19,4 @@ In this config file, you can change several parameters:
 - minimum size of unitigs analysed to predict genes.
 - max memory used by Bcalm2 (in Mo)
 
-You can also change the names of the conditions you experiment with for the run:
-```snakemake
-condition:
-    - acne
-    - healthy
-```
 Or change the paths, were the databases are and were the results will be. :exclamation: It is important that you give _absolute_ paths and use double quotes `"` :exclamation:.
