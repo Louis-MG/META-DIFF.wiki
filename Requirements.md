@@ -20,3 +20,7 @@ In this config file, you can change several parameters:
 - max memory used by Bcalm2 (in Mo)
 
 Or change the paths, were the databases are and were the results will be. :exclamation: It is important that you give _absolute_ paths and use double quotes `"` :exclamation:.
+
+# Tools versions
+
+This pipeline has been tested with Snakemake version 9.27.0. and conda 26.7.2 .
